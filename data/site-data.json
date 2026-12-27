@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentHash": "a3488eb2e3b3583b7eab738e6bdb27b7d7b9fd56386afb8b636a46aa2607be4d",
-  "publishedAt": "2026-12-27 14:01:02",
+  "contentHash": "0eaca8ae8986173e4d830a6bf930be028d3c8d924c3f920b40f98306fd3857dc",
+  "publishedAt": "2026-12-27 15:08:12",
   "inventory": [
     {
       "idx": 1,
@@ -13,8 +13,8 @@
       "rebate": "",
       "finalPrice": "1891",
       "retailPrice": "2199",
-      "prevStock": 1344,
-      "delta": -4
+      "prevStock": 1340,
+      "delta": 0
     },
     {
       "idx": 2,
@@ -34,26 +34,26 @@
       "brand": "OPPO",
       "model": "A7 Ultra 8+256",
       "color": "瑞雪白/沙丘灰",
-      "stock": 731,
+      "stock": 727,
       "pickupPrice": "2854",
       "rebate": "",
       "finalPrice": "2854",
       "retailPrice": "",
-      "prevStock": 757,
-      "delta": -26
+      "prevStock": 731,
+      "delta": -4
     },
     {
       "idx": 4,
       "brand": "OPPO",
       "model": "A7 Ultra 8+512",
-      "color": "瑞雪白/沙丘灰/凝光红",
-      "stock": 652,
+      "color": "瑞雪白/凝光红/沙丘灰",
+      "stock": 645,
       "pickupPrice": "3286",
       "rebate": "",
       "finalPrice": "3286",
       "retailPrice": "",
-      "prevStock": 691,
-      "delta": -39
+      "prevStock": 652,
+      "delta": -7
     },
     {
       "idx": 5,
@@ -65,21 +65,21 @@
       "rebate": "",
       "finalPrice": "5339",
       "retailPrice": "5999",
-      "prevStock": 564,
-      "delta": -12
+      "prevStock": 552,
+      "delta": 0
     },
     {
       "idx": 6,
       "brand": "OPPO",
       "model": "Reno17 12+512",
       "color": "奇遇喵/冰月白",
-      "stock": 406,
+      "stock": 405,
       "pickupPrice": "3459",
       "rebate": "",
       "finalPrice": "3459",
       "retailPrice": "3999",
-      "prevStock": 458,
-      "delta": -52
+      "prevStock": 406,
+      "delta": -1
     },
     {
       "idx": 7,
@@ -104,8 +104,8 @@
       "rebate": "",
       "finalPrice": "1547",
       "retailPrice": "1799",
-      "prevStock": 245,
-      "delta": -2
+      "prevStock": 243,
+      "delta": 0
     },
     {
       "idx": 9,
@@ -117,8 +117,8 @@
       "rebate": "",
       "finalPrice": "2149",
       "retailPrice": "2499",
-      "prevStock": 245,
-      "delta": -8
+      "prevStock": 237,
+      "delta": 0
     },
     {
       "idx": 10,
@@ -182,8 +182,8 @@
       "rebate": "",
       "finalPrice": "7199",
       "retailPrice": "7999",
-      "prevStock": 108,
-      "delta": -5
+      "prevStock": 103,
+      "delta": 0
     },
     {
       "idx": 15,
@@ -208,21 +208,21 @@
       "rebate": "",
       "finalPrice": "3113",
       "retailPrice": "3599",
-      "prevStock": 78,
-      "delta": -13
+      "prevStock": 65,
+      "delta": 0
     },
     {
       "idx": 17,
       "brand": "OPPO",
       "model": "A6t+ 4+128",
       "color": "墨竹黑",
-      "stock": 58,
+      "stock": 51,
       "pickupPrice": "999",
       "rebate": "",
       "finalPrice": "999",
       "retailPrice": "1399",
-      "prevStock": 72,
-      "delta": -14
+      "prevStock": 58,
+      "delta": -7
     },
     {
       "idx": 18,
@@ -247,8 +247,8 @@
       "rebate": "",
       "finalPrice": "6749",
       "retailPrice": "7499",
-      "prevStock": 40,
-      "delta": -1
+      "prevStock": 39,
+      "delta": 0
     },
     {
       "idx": 20,
@@ -273,8 +273,8 @@
       "rebate": "",
       "finalPrice": "5784",
       "retailPrice": "6499",
-      "prevStock": 43,
-      "delta": -11
+      "prevStock": 32,
+      "delta": 0
     },
     {
       "idx": 22,
@@ -338,8 +338,8 @@
       "rebate": "",
       "finalPrice": "1549",
       "retailPrice": "1799",
-      "prevStock": 4656,
-      "delta": -16
+      "prevStock": 4640,
+      "delta": 0
     },
     {
       "idx": 2,
@@ -351,8 +351,8 @@
       "rebate": "",
       "finalPrice": "3909",
       "retailPrice": "4499",
-      "prevStock": 1842,
-      "delta": -7
+      "prevStock": 1835,
+      "delta": 0
     },
     {
       "idx": 3,
@@ -377,8 +377,8 @@
       "rebate": "",
       "finalPrice": "3439",
       "retailPrice": "3999",
-      "prevStock": 789,
-      "delta": -4
+      "prevStock": 785,
+      "delta": 0
     },
     {
       "idx": 5,
@@ -416,8 +416,8 @@
       "rebate": "",
       "finalPrice": "3479",
       "retailPrice": "3999",
-      "prevStock": 585,
-      "delta": -6
+      "prevStock": 579,
+      "delta": 0
     },
     {
       "idx": 8,
@@ -442,8 +442,8 @@
       "rebate": "",
       "finalPrice": "3099",
       "retailPrice": "3599",
-      "prevStock": 313,
-      "delta": -5
+      "prevStock": 308,
+      "delta": 0
     },
     {
       "idx": 10,
@@ -461,19 +461,6 @@
     {
       "idx": 11,
       "brand": "vivo",
-      "model": "X500 12+512",
-      "color": "晴天/大地回声/晨曦",
-      "stock": 270,
-      "pickupPrice": "5339",
-      "rebate": "",
-      "finalPrice": "5339",
-      "retailPrice": "5999",
-      "prevStock": 270,
-      "delta": 0
-    },
-    {
-      "idx": 12,
-      "brand": "vivo",
       "model": "Y600s Pro 8+256",
       "color": "皓月黑/星曜紫",
       "stock": 266,
@@ -485,6 +472,19 @@
       "delta": 0
     },
     {
+      "idx": 12,
+      "brand": "vivo",
+      "model": "X500 12+512",
+      "color": "晴天/大地回声/晨曦",
+      "stock": 260,
+      "pickupPrice": "5339",
+      "rebate": "",
+      "finalPrice": "5339",
+      "retailPrice": "5999",
+      "prevStock": 270,
+      "delta": -10
+    },
+    {
       "idx": 13,
       "brand": "vivo",
       "model": "Y60s 6+128",
@@ -494,8 +494,8 @@
       "rebate": "",
       "finalPrice": "1199",
       "retailPrice": "1799",
-      "prevStock": 229,
-      "delta": -3
+      "prevStock": 226,
+      "delta": 0
     },
     {
       "idx": 14,
@@ -604,19 +604,6 @@
     {
       "idx": 22,
       "brand": "vivo",
-      "model": "Y600 6+256",
-      "color": "宝石蓝",
-      "stock": 44,
-      "pickupPrice": "1889",
-      "rebate": "",
-      "finalPrice": "1889",
-      "retailPrice": "2199",
-      "prevStock": 44,
-      "delta": 0
-    },
-    {
-      "idx": 23,
-      "brand": "vivo",
       "model": "X Fold6 12+256",
       "color": "极夜/蓝洞/盐湖",
       "stock": 43,
@@ -628,7 +615,7 @@
       "delta": 0
     },
     {
-      "idx": 24,
+      "idx": 23,
       "brand": "vivo",
       "model": "X300 E 12+256",
       "color": "日光橙/辰夜黑/月光白",
@@ -641,7 +628,7 @@
       "delta": 0
     },
     {
-      "idx": 25,
+      "idx": 24,
       "brand": "vivo",
       "model": "S60 元气版 12+256",
       "color": "星星海/仲夏夜/初夏绿",
@@ -654,7 +641,7 @@
       "delta": 0
     },
     {
-      "idx": 26,
+      "idx": 25,
       "brand": "vivo",
       "model": "X Fold6 16+1T",
       "color": "盐湖/蓝洞/极夜",
@@ -665,6 +652,19 @@
       "retailPrice": "10999",
       "prevStock": 39,
       "delta": 0
+    },
+    {
+      "idx": 26,
+      "brand": "vivo",
+      "model": "Y600 6+256",
+      "color": "宝石蓝",
+      "stock": 38,
+      "pickupPrice": "1889",
+      "rebate": "",
+      "finalPrice": "1889",
+      "retailPrice": "2199",
+      "prevStock": 44,
+      "delta": -6
     },
     {
       "idx": 27,
@@ -923,8 +923,8 @@
       "rebate": "",
       "finalPrice": "7395",
       "retailPrice": "8499",
-      "prevStock": 84,
-      "delta": -1
+      "prevStock": 83,
+      "delta": 0
     },
     {
       "idx": 10,
@@ -949,8 +949,8 @@
       "rebate": "",
       "finalPrice": "5100",
       "retailPrice": "5999",
-      "prevStock": 20,
-      "delta": -2
+      "prevStock": 18,
+      "delta": 0
     },
     {
       "idx": 12,
@@ -962,8 +962,8 @@
       "rebate": "",
       "finalPrice": "6020",
       "retailPrice": "6999",
-      "prevStock": 18,
-      "delta": -3
+      "prevStock": 15,
+      "delta": 0
     },
     {
       "idx": 13,
@@ -1144,8 +1144,8 @@
       "rebate": "",
       "finalPrice": "1976",
       "retailPrice": "",
-      "prevStock": 2984,
-      "delta": -5
+      "prevStock": 2979,
+      "delta": 0
     },
     {
       "idx": 2,
@@ -1165,13 +1165,13 @@
       "brand": "荣耀",
       "model": "700 12+512G",
       "color": "蓝调/晴空/冷白/粉雾",
-      "stock": 976,
+      "stock": 956,
       "pickupPrice": "3719",
       "rebate": "",
       "finalPrice": "3719",
       "retailPrice": "4299",
       "prevStock": 976,
-      "delta": 0
+      "delta": -20
     },
     {
       "idx": 4,
@@ -1196,8 +1196,8 @@
       "rebate": "",
       "finalPrice": "2236",
       "retailPrice": "",
-      "prevStock": 540,
-      "delta": -1
+      "prevStock": 539,
+      "delta": 0
     },
     {
       "idx": 6,
@@ -1230,13 +1230,13 @@
       "brand": "荣耀",
       "model": "700S 12+256G",
       "color": "晴空/蓝调/冷白/粉雾",
-      "stock": 427,
+      "stock": 423,
       "pickupPrice": "3113",
       "rebate": "",
       "finalPrice": "3113",
       "retailPrice": "3899",
       "prevStock": 427,
-      "delta": 0
+      "delta": -4
     },
     {
       "idx": 9,
@@ -1248,8 +1248,8 @@
       "rebate": "",
       "finalPrice": "4730",
       "retailPrice": "5499",
-      "prevStock": 387,
-      "delta": -3
+      "prevStock": 384,
+      "delta": 0
     },
     {
       "idx": 10,
@@ -1267,19 +1267,6 @@
     {
       "idx": 11,
       "brand": "荣耀",
-      "model": "700 16+512G",
-      "color": "冷白/晴空/蓝调/粉雾",
-      "stock": 238,
-      "pickupPrice": "4238",
-      "rebate": "",
-      "finalPrice": "4238",
-      "retailPrice": "4899",
-      "prevStock": 238,
-      "delta": 0
-    },
-    {
-      "idx": 12,
-      "brand": "荣耀",
       "model": "畅玩80 4+128",
       "color": "墨岩黑/海湖青/碧空蓝",
       "stock": 231,
@@ -1289,6 +1276,19 @@
       "retailPrice": "1099",
       "prevStock": 231,
       "delta": 0
+    },
+    {
+      "idx": 12,
+      "brand": "荣耀",
+      "model": "700 16+512G",
+      "color": "冷白/晴空/蓝调/粉雾",
+      "stock": 231,
+      "pickupPrice": "4238",
+      "rebate": "",
+      "finalPrice": "4238",
+      "retailPrice": "4899",
+      "prevStock": 238,
+      "delta": -7
     },
     {
       "idx": 13,
@@ -1586,8 +1586,8 @@
       "rebate": "390",
       "finalPrice": "1109",
       "retailPrice": "1999",
-      "prevStock": 4600,
-      "delta": -62
+      "prevStock": 4538,
+      "delta": 0
     },
     {
       "idx": 2,
@@ -1651,8 +1651,8 @@
       "rebate": "",
       "finalPrice": "1614",
       "retailPrice": "1899",
-      "prevStock": 82,
-      "delta": -50
+      "prevStock": 32,
+      "delta": 0
     },
     {
       "idx": 7,
@@ -1820,21 +1820,21 @@
       "rebate": "",
       "finalPrice": "854",
       "retailPrice": "999",
-      "prevStock": 1677,
-      "delta": -11
+      "prevStock": 1666,
+      "delta": 0
     },
     {
       "idx": 2,
       "brand": "小天才",
       "model": "Z6Pro",
       "color": "星云粉/天境蓝",
-      "stock": 1455,
+      "stock": 1453,
       "pickupPrice": "854",
       "rebate": "",
       "finalPrice": "854",
       "retailPrice": "999",
-      "prevStock": 1464,
-      "delta": -9
+      "prevStock": 1455,
+      "delta": -2
     },
     {
       "idx": 3,
@@ -1846,8 +1846,8 @@
       "rebate": "",
       "finalPrice": "1004",
       "retailPrice": "1169",
-      "prevStock": 302,
-      "delta": -4
+      "prevStock": 298,
+      "delta": 0
     },
     {
       "idx": 4,
@@ -1885,8 +1885,8 @@
       "rebate": "",
       "finalPrice": "1709",
       "retailPrice": "1999",
-      "prevStock": 169,
-      "delta": -1
+      "prevStock": 168,
+      "delta": 0
     },
     {
       "idx": 7,
@@ -1911,8 +1911,8 @@
       "rebate": "",
       "finalPrice": "1199",
       "retailPrice": "1399",
-      "prevStock": 128,
-      "delta": -12
+      "prevStock": 116,
+      "delta": 0
     },
     {
       "idx": 9,
@@ -1989,8 +1989,8 @@
       "rebate": "",
       "finalPrice": "4640",
       "retailPrice": "",
-      "prevStock": 288,
-      "delta": -2
+      "prevStock": 286,
+      "delta": 0
     },
     {
       "idx": 4,
@@ -2020,151 +2020,111 @@
     }
   ],
   "meta": {
-    "dataTime": "2026-12-27 13:32",
-    "sourceTime": "2026-12-27 13:32:06",
+    "dataTime": "2026-12-27 14:32",
+    "sourceTime": "2026-12-27 14:32:10",
     "source": "云端报价 · 最新报价单.xlsx",
-    "title": "中移终端和动力价格指引 库存时间 2026-12-27 13:32",
+    "title": "中移终端和动力价格指引 库存时间 2026-12-27 14:32",
     "publisher": "cloud",
-    "updatedAt": "2026-12-27 14:01",
+    "updatedAt": "2026-12-27 15:08",
     "rows": 155,
-    "compareFrom": "2026-12-27 10:32",
-    "netChange": -394
+    "compareFrom": "2026-12-27 13:32",
+    "netChange": -68
   },
   "changes": {
-    "compareFrom": "2026-12-27 10:32",
-    "compareTo": "2026-12-27 13:32",
-    "generatedAt": "2026-12-27 14:01",
+    "compareFrom": "2026-12-27 13:32",
+    "compareTo": "2026-12-27 14:32",
+    "generatedAt": "2026-12-27 15:08",
     "summary": {
-      "prevTotal": 50860,
-      "total": 50466,
-      "net": -394,
+      "prevTotal": 50466,
+      "total": 50398,
+      "net": -68,
       "up": 0,
-      "down": 32,
-      "flat": 123,
+      "down": 10,
+      "flat": 145,
       "added": 0,
       "removed": 0,
-      "changed": 32
+      "changed": 10
     },
     "movers": [
       {
-        "brand": "小米科技",
-        "model": "R80 6+128",
-        "color": "黑色/凤羽白/流云蓝/革纹棕",
-        "prevStock": 4600,
-        "stock": 4538,
-        "delta": -62
+        "brand": "荣耀",
+        "model": "700 12+512G",
+        "color": "蓝调/晴空/冷白/粉雾",
+        "prevStock": 976,
+        "stock": 956,
+        "delta": -20
       },
       {
-        "brand": "OPPO",
-        "model": "Reno17 12+512",
-        "color": "奇遇喵/冰月白",
-        "prevStock": 458,
-        "stock": 406,
-        "delta": -52
-      },
-      {
-        "brand": "小米科技",
-        "model": "M100 6+256",
-        "color": "浩夜黑",
-        "prevStock": 82,
-        "stock": 32,
-        "delta": -50
+        "brand": "vivo",
+        "model": "X500 12+512",
+        "color": "晴天/大地回声/晨曦",
+        "prevStock": 270,
+        "stock": 260,
+        "delta": -10
       },
       {
         "brand": "OPPO",
         "model": "A7 Ultra 8+512",
-        "color": "瑞雪白/沙丘灰/凝光红",
-        "prevStock": 691,
-        "stock": 652,
-        "delta": -39
-      },
-      {
-        "brand": "OPPO",
-        "model": "A7 Ultra 8+256",
-        "color": "瑞雪白/沙丘灰",
-        "prevStock": 757,
-        "stock": 731,
-        "delta": -26
-      },
-      {
-        "brand": "vivo",
-        "model": "Y600i 6+256",
-        "color": "极夜黑/满天星/晴空蓝",
-        "prevStock": 4656,
-        "stock": 4640,
-        "delta": -16
+        "color": "瑞雪白/凝光红/沙丘灰",
+        "prevStock": 652,
+        "stock": 645,
+        "delta": -7
       },
       {
         "brand": "OPPO",
         "model": "A6t+ 4+128",
         "color": "墨竹黑",
-        "prevStock": 72,
-        "stock": 58,
-        "delta": -14
+        "prevStock": 58,
+        "stock": 51,
+        "delta": -7
+      },
+      {
+        "brand": "荣耀",
+        "model": "700 16+512G",
+        "color": "冷白/晴空/蓝调/粉雾",
+        "prevStock": 238,
+        "stock": 231,
+        "delta": -7
+      },
+      {
+        "brand": "vivo",
+        "model": "Y600 6+256",
+        "color": "宝石蓝",
+        "prevStock": 44,
+        "stock": 38,
+        "delta": -6
       },
       {
         "brand": "OPPO",
-        "model": "Reno17 8+256",
-        "color": "奇遇喵",
-        "prevStock": 78,
-        "stock": 65,
-        "delta": -13
+        "model": "A7 Ultra 8+256",
+        "color": "瑞雪白/沙丘灰",
+        "prevStock": 731,
+        "stock": 727,
+        "delta": -4
       },
       {
-        "brand": "OPPO",
-        "model": "Find X10 12+512",
-        "color": "冰蓝/浅钛/清橙/森绿",
-        "prevStock": 564,
-        "stock": 552,
-        "delta": -12
-      },
-      {
-        "brand": "小天才",
-        "model": "Z9A",
-        "color": "月汐紫/星宇灰",
-        "prevStock": 128,
-        "stock": 116,
-        "delta": -12
-      },
-      {
-        "brand": "OPPO",
-        "model": "Find X10 16+512",
-        "color": "清橙/浅钛/森绿/冰蓝",
-        "prevStock": 43,
-        "stock": 32,
-        "delta": -11
-      },
-      {
-        "brand": "小天才",
-        "model": "Z6Pro_W2302AC",
-        "color": "茶金白/陨石灰",
-        "prevStock": 1677,
-        "stock": 1666,
-        "delta": -11
+        "brand": "荣耀",
+        "model": "700S 12+256G",
+        "color": "晴空/蓝调/冷白/粉雾",
+        "prevStock": 427,
+        "stock": 423,
+        "delta": -4
       },
       {
         "brand": "小天才",
         "model": "Z6Pro",
         "color": "星云粉/天境蓝",
-        "prevStock": 1464,
-        "stock": 1455,
-        "delta": -9
+        "prevStock": 1455,
+        "stock": 1453,
+        "delta": -2
       },
       {
         "brand": "OPPO",
-        "model": "A7 Pro 8+256",
-        "color": "大漠棕/步步生花/乘风破浪",
-        "prevStock": 245,
-        "stock": 237,
-        "delta": -8
-      },
-      {
-        "brand": "vivo",
-        "model": "S70 旗舰版 12+512",
-        "color": "雪地精灵/晴空蓝/星空黑",
-        "prevStock": 1842,
-        "stock": 1835,
-        "delta": -7
+        "model": "Reno17 12+512",
+        "color": "奇遇喵/冰月白",
+        "prevStock": 406,
+        "stock": 405,
+        "delta": -1
       }
     ]
   },
@@ -2174,18 +2134,18 @@
     "metric": "stockDecrease",
     "metricLabel": "今日库存减少",
     "startAt": "2026-12-26 22:32",
-    "endAt": "2026-12-27 13:32",
+    "endAt": "2026-12-27 14:32",
     "startSource": "stock_baseline.json",
     "openingSelection": "无历史快照，使用上一批次库存基线",
-    "generatedAt": "2026-12-27 14:01:02",
+    "generatedAt": "2026-12-27 15:08:12",
     "summary": {
-      "rankedModels": 36,
+      "rankedModels": 40,
       "matchedModels": 155,
       "newModels": 0,
       "removedModels": 1,
-      "totalDecrease": 538,
+      "totalDecrease": 606,
       "totalReplenish": 2,
-      "netChange": -536
+      "netChange": -604
     },
     "note": "按今日期初至当前的库存净减少排序；补货会冲减。库存减少不等同真实零售销量，也可能含调拨、退货或盘点。 另有 1 个期初机型未出现在当前报价中，未按售罄计入榜单。",
     "items": [
@@ -2194,10 +2154,10 @@
         "model": "Reno17 12+512",
         "color": "奇遇喵/冰月白",
         "startStock": 477,
-        "stock": 406,
-        "decrease": 71,
+        "stock": 405,
+        "decrease": 72,
         "replenish": 0,
-        "net": -71,
+        "net": -72,
         "retailPrice": "3999",
         "rank": 1
       },
@@ -2214,6 +2174,18 @@
         "rank": 2
       },
       {
+        "brand": "OPPO",
+        "model": "A7 Ultra 8+512",
+        "color": "瑞雪白/凝光红/沙丘灰",
+        "startStock": 697,
+        "stock": 645,
+        "decrease": 52,
+        "replenish": 0,
+        "net": -52,
+        "retailPrice": "",
+        "rank": 3
+      },
+      {
         "brand": "小米科技",
         "model": "M100 6+256",
         "color": "浩夜黑",
@@ -2223,18 +2195,6 @@
         "replenish": 0,
         "net": -50,
         "retailPrice": "1899",
-        "rank": 3
-      },
-      {
-        "brand": "OPPO",
-        "model": "A7 Ultra 8+512",
-        "color": "瑞雪白/沙丘灰/凝光红",
-        "startStock": 697,
-        "stock": 652,
-        "decrease": 45,
-        "replenish": 0,
-        "net": -45,
-        "retailPrice": "",
         "rank": 4
       },
       {
@@ -2242,10 +2202,10 @@
         "model": "A7 Ultra 8+256",
         "color": "瑞雪白/沙丘灰",
         "startStock": 774,
-        "stock": 731,
-        "decrease": 43,
+        "stock": 727,
+        "decrease": 47,
         "replenish": 0,
-        "net": -43,
+        "net": -47,
         "retailPrice": "",
         "rank": 5
       },
@@ -2263,6 +2223,18 @@
       },
       {
         "brand": "OPPO",
+        "model": "A6t+ 4+128",
+        "color": "墨竹黑",
+        "startStock": 78,
+        "stock": 51,
+        "decrease": 27,
+        "replenish": 0,
+        "net": -27,
+        "retailPrice": "1399",
+        "rank": 7
+      },
+      {
+        "brand": "OPPO",
         "model": "A7 Pro 6+256",
         "color": "乘风破浪/步步生花/大漠棕",
         "startStock": 1360,
@@ -2271,19 +2243,19 @@
         "replenish": 0,
         "net": -20,
         "retailPrice": "2199",
-        "rank": 7
+        "rank": 8
       },
       {
-        "brand": "OPPO",
-        "model": "A6t+ 4+128",
-        "color": "墨竹黑",
-        "startStock": 78,
-        "stock": 58,
+        "brand": "荣耀",
+        "model": "700 12+512G",
+        "color": "蓝调/晴空/冷白/粉雾",
+        "startStock": 976,
+        "stock": 956,
         "decrease": 20,
         "replenish": 0,
         "net": -20,
-        "retailPrice": "1399",
-        "rank": 8
+        "retailPrice": "4299",
+        "rank": 9
       },
       {
         "brand": "OPPO",
@@ -2295,7 +2267,7 @@
         "replenish": 0,
         "net": -20,
         "retailPrice": "6499",
-        "rank": 9
+        "rank": 10
       },
       {
         "brand": "OPPO",
@@ -2307,7 +2279,19 @@
         "replenish": 0,
         "net": -18,
         "retailPrice": "3599",
-        "rank": 10
+        "rank": 11
+      },
+      {
+        "brand": "vivo",
+        "model": "X500 12+512",
+        "color": "晴天/大地回声/晨曦",
+        "startStock": 277,
+        "stock": 260,
+        "decrease": 17,
+        "replenish": 0,
+        "net": -17,
+        "retailPrice": "5999",
+        "rank": 12
       },
       {
         "brand": "vivo",
@@ -2319,7 +2303,7 @@
         "replenish": 0,
         "net": -16,
         "retailPrice": "1799",
-        "rank": 11
+        "rank": 13
       },
       {
         "brand": "OPPO",
@@ -2331,7 +2315,7 @@
         "replenish": 0,
         "net": -16,
         "retailPrice": "5999",
-        "rank": 12
+        "rank": 14
       },
       {
         "brand": "小天才",
@@ -2343,7 +2327,7 @@
         "replenish": 0,
         "net": -13,
         "retailPrice": "999",
-        "rank": 13
+        "rank": 15
       },
       {
         "brand": "小天才",
@@ -2355,19 +2339,19 @@
         "replenish": 0,
         "net": -12,
         "retailPrice": "1399",
-        "rank": 14
+        "rank": 16
       },
       {
         "brand": "小天才",
         "model": "Z6Pro",
         "color": "星云粉/天境蓝",
         "startStock": 1464,
-        "stock": 1455,
-        "decrease": 9,
+        "stock": 1453,
+        "decrease": 11,
         "replenish": 0,
-        "net": -9,
+        "net": -11,
         "retailPrice": "999",
-        "rank": 15
+        "rank": 17
       },
       {
         "brand": "OPPO",
@@ -2379,7 +2363,7 @@
         "replenish": 0,
         "net": -8,
         "retailPrice": "5499",
-        "rank": 16
+        "rank": 18
       },
       {
         "brand": "OPPO",
@@ -2391,7 +2375,7 @@
         "replenish": 0,
         "net": -8,
         "retailPrice": "2499",
-        "rank": 17
+        "rank": 19
       },
       {
         "brand": "vivo",
@@ -2403,19 +2387,19 @@
         "replenish": 0,
         "net": -7,
         "retailPrice": "4499",
-        "rank": 18
+        "rank": 20
       },
       {
-        "brand": "vivo",
-        "model": "X500 12+512",
-        "color": "晴天/大地回声/晨曦",
-        "startStock": 277,
-        "stock": 270,
+        "brand": "荣耀",
+        "model": "700 16+512G",
+        "color": "冷白/晴空/蓝调/粉雾",
+        "startStock": 238,
+        "stock": 231,
         "decrease": 7,
         "replenish": 0,
         "net": -7,
-        "retailPrice": "5999",
-        "rank": 19
+        "retailPrice": "4899",
+        "rank": 21
       },
       {
         "brand": "vivo",
@@ -2427,7 +2411,19 @@
         "replenish": 0,
         "net": -6,
         "retailPrice": "3999",
-        "rank": 20
+        "rank": 22
+      },
+      {
+        "brand": "vivo",
+        "model": "Y600 6+256",
+        "color": "宝石蓝",
+        "startStock": 44,
+        "stock": 38,
+        "decrease": 6,
+        "replenish": 0,
+        "net": -6,
+        "retailPrice": "2199",
+        "rank": 23
       },
       {
         "brand": "荣耀",
@@ -2439,7 +2435,7 @@
         "replenish": 0,
         "net": -5,
         "retailPrice": "",
-        "rank": 21
+        "rank": 24
       },
       {
         "brand": "vivo",
@@ -2451,7 +2447,7 @@
         "replenish": 0,
         "net": -5,
         "retailPrice": "3599",
-        "rank": 22
+        "rank": 25
       },
       {
         "brand": "OPPO",
@@ -2463,7 +2459,7 @@
         "replenish": 0,
         "net": -5,
         "retailPrice": "7999",
-        "rank": 23
+        "rank": 26
       },
       {
         "brand": "OPPO",
@@ -2475,7 +2471,7 @@
         "replenish": 0,
         "net": -5,
         "retailPrice": "5499",
-        "rank": 24
+        "rank": 27
       },
       {
         "brand": "vivo",
@@ -2487,7 +2483,19 @@
         "replenish": 0,
         "net": -4,
         "retailPrice": "3999",
-        "rank": 25
+        "rank": 28
+      },
+      {
+        "brand": "荣耀",
+        "model": "700S 12+256G",
+        "color": "晴空/蓝调/冷白/粉雾",
+        "startStock": 427,
+        "stock": 423,
+        "decrease": 4,
+        "replenish": 0,
+        "net": -4,
+        "retailPrice": "3899",
+        "rank": 29
       },
       {
         "brand": "小天才",
@@ -2499,7 +2507,7 @@
         "replenish": 0,
         "net": -4,
         "retailPrice": "1169",
-        "rank": 26
+        "rank": 30
       },
       {
         "brand": "荣耀",
@@ -2511,7 +2519,7 @@
         "replenish": 0,
         "net": -3,
         "retailPrice": "5499",
-        "rank": 27
+        "rank": 31
       },
       {
         "brand": "vivo",
@@ -2523,7 +2531,7 @@
         "replenish": 0,
         "net": -3,
         "retailPrice": "1799",
-        "rank": 28
+        "rank": 32
       },
       {
         "brand": "华为",
@@ -2535,7 +2543,7 @@
         "replenish": 0,
         "net": -3,
         "retailPrice": "6999",
-        "rank": 29
+        "rank": 33
       },
       {
         "brand": "其他",
@@ -2547,7 +2555,7 @@
         "replenish": 0,
         "net": -2,
         "retailPrice": "",
-        "rank": 30
+        "rank": 34
       },
       {
         "brand": "OPPO",
@@ -2559,7 +2567,7 @@
         "replenish": 0,
         "net": -2,
         "retailPrice": "1799",
-        "rank": 31
+        "rank": 35
       },
       {
         "brand": "华为",
@@ -2571,7 +2579,7 @@
         "replenish": 0,
         "net": -2,
         "retailPrice": "5999",
-        "rank": 32
+        "rank": 36
       },
       {
         "brand": "荣耀",
@@ -2583,7 +2591,7 @@
         "replenish": 0,
         "net": -1,
         "retailPrice": "",
-        "rank": 33
+        "rank": 37
       },
       {
         "brand": "小天才",
@@ -2595,7 +2603,7 @@
         "replenish": 0,
         "net": -1,
         "retailPrice": "1999",
-        "rank": 34
+        "rank": 38
       },
       {
         "brand": "华为",
@@ -2607,7 +2615,7 @@
         "replenish": 0,
         "net": -1,
         "retailPrice": "8499",
-        "rank": 35
+        "rank": 39
       },
       {
         "brand": "OPPO",
@@ -2619,17 +2627,17 @@
         "replenish": 0,
         "net": -1,
         "retailPrice": "7499",
-        "rank": 36
+        "rank": 40
       }
     ]
   },
   "arrivals": {
     "caliber": "stockout-return-v1",
     "day": "2026-12-27",
-    "generatedAt": "2026-12-27 14:01",
+    "generatedAt": "2026-12-27 15:08",
     "source": "stockout-return-arrivals",
     "caliberLabel": "仅统计昨日库存表无货（缺席）、今日重新到货的机型",
-    "batchTo": "2026-12-27 13:32",
+    "batchTo": "2026-12-27 14:32",
     "totalArrived": 0,
     "modelCount": 0,
     "items": []
@@ -2896,134 +2904,24 @@
     "generatedAt": "2026-12-17 08:46:11",
     "keyedIndexCount": 105,
     "keyed_index": {
-      "OPPO|A7 Pro 6+256": {
-        "price": 1891,
-        "retail": 2199,
-        "conflict": false
-      },
-      "小米科技|M100 8+128": {
-        "price": 1444,
-        "retail": 1699,
-        "conflict": false
-      },
-      "荣耀|Magic8 BKQ AN00 16+512": {
-        "price": 4300,
-        "retail": 4999,
-        "conflict": false
-      },
-      "荣耀|Magic9 Pro Max 12+512": {
-        "price": 6120,
-        "retail": 6999,
-        "conflict": false
-      },
-      "华为|Mate 90 12+512": {
-        "price": 6020,
-        "retail": 6999,
-        "conflict": false
-      },
-      "vivo|X500 Pro 16+1024": {
-        "price": 7689,
-        "retail": 8499,
-        "conflict": false
-      },
-      "OPPO|Reno17 Pro 12+256": {
-        "price": 4001,
-        "retail": 4599,
-        "conflict": false
-      },
-      "vivo|X500 Pro Max 卫星通信版 12+1024": {
-        "price": 8139,
-        "retail": 8999,
-        "conflict": false
-      },
-      "OPPO|Reno17 8+256": {
-        "price": 3113,
-        "retail": 3599,
-        "conflict": false
-      },
-      "OPPO|A6144+ 6+128": {
+      "vivo|Y60s 6+128": {
         "price": 1199,
-        "retail": 1699,
+        "retail": 1799,
         "conflict": false
       },
-      "vivo|Y600 6+256": {
-        "price": 1889,
-        "retail": 2199,
+      "vivo|S70 旗舰版 12+512": {
+        "price": 3909,
+        "retail": 4499,
         "conflict": false
       },
-      "vivo|X Fold6 16+1024": {
-        "price": 9899,
-        "retail": 10999,
+      "vivo|S70 12+512": {
+        "price": 3439,
+        "retail": 3999,
         "conflict": false
       },
-      "vivo|S70 12+256": {
-        "price": 3099,
-        "retail": 3599,
-        "conflict": false
-      },
-      "vivo|X300 E 12+512": {
-        "price": 4669,
-        "retail": 5299,
-        "conflict": false
-      },
-      "荣耀|Power2 12+512": {
-        "price": 3102,
-        "retail": 3599,
-        "conflict": false
-      },
-      "OPPO|A7 Pro Max 12+256": {
-        "price": 2321,
-        "retail": 2699,
-        "conflict": false
-      },
-      "vivo|X500 Pro Max 创作者套装 16+1024": {
-        "price": 11759,
-        "retail": 12999,
-        "conflict": false
-      },
-      "荣耀|Magic8 Pro BKQ AN90 16+1024": {
-        "price": 5762,
-        "retail": 6699,
-        "conflict": false
-      },
-      "vivo|X500 16+512": {
-        "price": 5779,
-        "retail": 6499,
-        "conflict": false
-      },
-      "iQOO|Z11x 12+256": {
-        "price": 2249,
-        "retail": 2499,
-        "conflict": false
-      },
-      "vivo|S60 元气版 12+256": {
-        "price": 2749,
-        "retail": 3199,
-        "conflict": false
-      },
-      "vivo|Y600s Pro 8+512": {
-        "price": 2579,
-        "retail": 2999,
-        "conflict": false
-      },
-      "荣耀|V6 PNM AN10 12+512": {
-        "price": 9000,
-        "retail": 9999,
-        "conflict": false
-      },
-      "OPPO|Find X10 E 16+512": {
-        "price": 4839,
+      "小米科技|K100PMax16+512": {
+        "price": 5169,
         "retail": 5499,
-        "conflict": false
-      },
-      "vivo|X Fold6 12+256": {
-        "price": 7279,
-        "retail": 7999,
-        "conflict": false
-      },
-      "华为|Mate 90 Air 12+512": {
-        "price": 5125,
-        "retail": 5999,
         "conflict": false
       },
       "iQOO|Z11 12+512": {
@@ -3031,84 +2929,19 @@
         "retail": 3499,
         "conflict": false
       },
-      "荣耀|700S 12+512": {
-        "price": 3373,
-        "retail": 4599,
-        "conflict": false
-      },
-      "华为|畅享 100 Pro 6+256": {
-        "price": 1865,
-        "retail": 2199,
-        "conflict": false
-      },
-      "小米科技|M100 8+128AI": {
-        "price": 1444,
-        "retail": 1699,
-        "conflict": false
-      },
-      "荣耀|Magic9 超能版 12+512": {
-        "price": 4330,
-        "retail": 4999,
-        "conflict": false
-      },
-      "荣耀|Magic9 超能版 16+512": {
-        "price": 4760,
-        "retail": 5499,
-        "conflict": false
-      },
-      "OPPO|Find X10 Pro Max 16+1024": {
-        "price": 8099,
-        "retail": 8999,
-        "conflict": false
-      },
-      "小米科技|M100Pro12+256": {
-        "price": 2123,
-        "retail": 2499,
-        "conflict": false
-      },
-      "荣耀|Magic8 BKQ AN00 12+512": {
-        "price": 4128,
+      "华为|nova 16 Pro 12+512": {
+        "price": 3855,
         "retail": 4799,
         "conflict": false
       },
-      "vivo|Y60e 4+128": {
-        "price": 999,
-        "retail": 1499,
+      "OPPO|Reno17 8+256": {
+        "price": 3113,
+        "retail": 3599,
         "conflict": false
       },
-      "荣耀|700 Pro 16+512": {
-        "price": 4843,
-        "retail": 5999,
-        "conflict": false
-      },
-      "iQOO|Neo12 16+512": {
-        "price": 4949,
-        "retail": 5499,
-        "conflict": false
-      },
-      "vivo|Y60s 6+128": {
-        "price": 1199,
-        "retail": 1799,
-        "conflict": false
-      },
-      "vivo|X500 Pro Max 卫星通信版 16+1024": {
-        "price": 8599,
-        "retail": 9499,
-        "conflict": false
-      },
-      "荣耀|Magic8 Pro BKQ AN10 16+512": {
-        "price": 5332,
-        "retail": 6199,
-        "conflict": false
-      },
-      "荣耀|Magic9 AI版 12+512": {
-        "price": 4730,
-        "retail": 5499,
-        "conflict": false
-      },
-      "小米科技|R80 6+256": {
-        "price": 1799,
-        "retail": 2399,
+      "iQOO|Z11s 8+256": {
+        "price": 2089,
+        "retail": 2299,
         "conflict": false
       },
       "小米科技|M100 6+256": {
@@ -3116,29 +2949,29 @@
         "retail": 1899,
         "conflict": false
       },
-      "vivo|Y600i 6+256": {
-        "price": 1549,
-        "retail": 1799,
+      "vivo|X500 16+512": {
+        "price": 5779,
+        "retail": 6499,
         "conflict": false
       },
-      "OPPO|A6144+ 4+128": {
-        "price": 999,
-        "retail": 1399,
-        "conflict": false
-      },
-      "vivo|S60 12+512": {
-        "price": 3439,
+      "OPPO|Reno17 12+512": {
+        "price": 3459,
         "retail": 3999,
         "conflict": false
       },
-      "华为|Mate 90 Pro 12+256": {
-        "price": 6020,
-        "retail": 6999,
+      "小米科技|R80 6+128": {
+        "price": 1499,
+        "retail": 1999,
         "conflict": false
       },
-      "荣耀|Magic9 16+1024": {
-        "price": 6050,
-        "retail": 6999,
+      "OPPO|A6144+ 6+128": {
+        "price": 1199,
+        "retail": 1699,
+        "conflict": false
+      },
+      "iQOO|Z11x 12+256": {
+        "price": 2249,
+        "retail": 2499,
         "conflict": false
       },
       "vivo|X300 E 12+256": {
@@ -3146,24 +2979,14 @@
         "retail": 4799,
         "conflict": false
       },
-      "华为|nova 16 Ultra 12+512": {
-        "price": 4358,
-        "retail": 5199,
+      "小米科技|M100 8+128AI": {
+        "price": 1444,
+        "retail": 1699,
         "conflict": false
       },
-      "华为|Mate 90 12+256": {
-        "price": 5100,
-        "retail": 5999,
-        "conflict": false
-      },
-      "荣耀|700 Pro 12+512": {
-        "price": 4324,
-        "retail": 5499,
-        "conflict": false
-      },
-      "vivo|Y600i 6+128": {
-        "price": 1379,
-        "retail": 1599,
+      "vivo|Y60e 4+128": {
+        "price": 999,
+        "retail": 1499,
         "conflict": false
       },
       "华为|Mate 90 Air 12+256": {
@@ -3171,19 +2994,49 @@
         "retail": 4999,
         "conflict": false
       },
+      "vivo|X Fold6 16+512": {
+        "price": 8999,
+        "retail": 9999,
+        "conflict": false
+      },
+      "荣耀|Magic8 BKQ AN00 16+512": {
+        "price": 4300,
+        "retail": 4999,
+        "conflict": false
+      },
+      "华为|Mate 90 Pro 16+512": {
+        "price": 7395,
+        "retail": 8499,
+        "conflict": false
+      },
+      "小米科技|M100Pro12+256": {
+        "price": 2123,
+        "retail": 2499,
+        "conflict": false
+      },
+      "华为|畅享 100 Pro 6+256": {
+        "price": 1865,
+        "retail": 2199,
+        "conflict": false
+      },
+      "vivo|S60 元气版 12+256": {
+        "price": 2749,
+        "retail": 3199,
+        "conflict": false
+      },
       "vivo|Y60e 6+128": {
         "price": 1199,
         "retail": 1799,
         "conflict": false
       },
-      "vivo|X500 12+512": {
-        "price": 5339,
-        "retail": 5999,
+      "OPPO|Find X10 16+512": {
+        "price": 5784,
+        "retail": 6499,
         "conflict": false
       },
-      "vivo|S60 元气版 12+512": {
-        "price": 3009,
-        "retail": 3499,
+      "荣耀|Magic8 Pro BKQ AN90 16+1024": {
+        "price": 5762,
+        "retail": 6699,
         "conflict": false
       },
       "华为|nova 16 12+256": {
@@ -3191,8 +3044,263 @@
         "retail": 3399,
         "conflict": false
       },
+      "荣耀|700 Pro 12+512": {
+        "price": 4324,
+        "retail": 5499,
+        "conflict": false
+      },
+      "荣耀|Magic9 超能版 16+512": {
+        "price": 4760,
+        "retail": 5499,
+        "conflict": false
+      },
+      "vivo|X500 12+512": {
+        "price": 5339,
+        "retail": 5999,
+        "conflict": false
+      },
+      "vivo|S60 元气版 8+256": {
+        "price": 2519,
+        "retail": 2899,
+        "conflict": false
+      },
+      "iQOO|Z11x 8+256": {
+        "price": 1909,
+        "retail": 2099,
+        "conflict": false
+      },
+      "OPPO|Find X10 Pro Max 12+512": {
+        "price": 6749,
+        "retail": 7499,
+        "conflict": false
+      },
+      "vivo|X Fold6 12+256": {
+        "price": 7279,
+        "retail": 7999,
+        "conflict": false
+      },
+      "vivo|S60 元气版 12+512": {
+        "price": 3009,
+        "retail": 3499,
+        "conflict": false
+      },
+      "vivo|Y600 6+256": {
+        "price": 1889,
+        "retail": 2199,
+        "conflict": false
+      },
+      "vivo|X500 Pro Max 创作者套装 16+1024": {
+        "price": 11759,
+        "retail": 12999,
+        "conflict": false
+      },
+      "荣耀|700S 12+512": {
+        "price": 3373,
+        "retail": 4599,
+        "conflict": false
+      },
+      "OPPO|Find X10 E 12+256": {
+        "price": 4399,
+        "retail": 4999,
+        "conflict": false
+      },
+      "vivo|X500 Pro Max 卫星通信版 12+1024": {
+        "price": 8139,
+        "retail": 8999,
+        "conflict": false
+      },
+      "vivo|S70 旗舰版 12+256": {
+        "price": 3479,
+        "retail": 3999,
+        "conflict": false
+      },
+      "vivo|Y600s Pro 8+512": {
+        "price": 2579,
+        "retail": 2999,
+        "conflict": false
+      },
+      "荣耀|Magic9 16+512": {
+        "price": 5190,
+        "retail": 5999,
+        "conflict": false
+      },
+      "vivo|X500 12+256": {
+        "price": 4889,
+        "retail": 5499,
+        "conflict": false
+      },
+      "iQOO|Neo12 12+512": {
+        "price": 4689,
+        "retail": 5099,
+        "conflict": false
+      },
+      "荣耀|700 Pro 16+512": {
+        "price": 4843,
+        "retail": 5999,
+        "conflict": false
+      },
+      "vivo|X Fold6 12+512": {
+        "price": 8099,
+        "retail": 8999,
+        "conflict": false
+      },
+      "荣耀|Magic8 BKQ AN00 12+512": {
+        "price": 4128,
+        "retail": 4799,
+        "conflict": false
+      },
+      "荣耀|700S 12+256": {
+        "price": 3113,
+        "retail": 3899,
+        "conflict": false
+      },
+      "荣耀|V6 PNM AN10 12+512": {
+        "price": 9000,
+        "retail": 9999,
+        "conflict": false
+      },
+      "vivo|X Fold6 16+1024": {
+        "price": 9899,
+        "retail": 10999,
+        "conflict": false
+      },
+      "荣耀|Magic9 12+512": {
+        "price": 4760,
+        "retail": 5499,
+        "conflict": false
+      },
+      "OPPO|A6144 6+256": {
+        "price": 1547,
+        "retail": 1799,
+        "conflict": false
+      },
+      "华为|Mate 90 Air 12+512": {
+        "price": 5125,
+        "retail": 5999,
+        "conflict": false
+      },
+      "OPPO|Reno17 Pro 12+256": {
+        "price": 4001,
+        "retail": 4599,
+        "conflict": false
+      },
+      "华为|nova 16 Ultra 12+512": {
+        "price": 4358,
+        "retail": 5199,
+        "conflict": false
+      },
+      "华为|Pura 90 Pro 16+512": {
+        "price": 5590,
+        "retail": 6499,
+        "conflict": false
+      },
+      "荣耀|V6 PNM AN10 16+512": {
+        "price": 9900,
+        "retail": 10999,
+        "conflict": false
+      },
+      "iQOO|Neo12 16+512": {
+        "price": 4949,
+        "retail": 5499,
+        "conflict": false
+      },
+      "荣耀|Magic9 超能版 12+512": {
+        "price": 4330,
+        "retail": 4999,
+        "conflict": false
+      },
+      "荣耀|Magic9 Pro Max 16+512": {
+        "price": 6555,
+        "retail": 7499,
+        "conflict": false
+      },
+      "vivo|Y600s Pro 8+256": {
+        "price": 2319,
+        "retail": 2699,
+        "conflict": false
+      },
+      "OPPO|A6k 6+256": {
+        "price": 1719,
+        "retail": 1999,
+        "conflict": false
+      },
+      "OPPO|Find X10 12+512": {
+        "price": 5339,
+        "retail": 5999,
+        "conflict": false
+      },
+      "荣耀|Power2 12+512": {
+        "price": 3102,
+        "retail": 3599,
+        "conflict": false
+      },
       "OPPO|Find X10 12+256": {
         "price": 4894,
+        "retail": 5499,
+        "conflict": false
+      },
+      "华为|Pura 90 Pro 12+512": {
+        "price": 5100,
+        "retail": 5999,
+        "conflict": false
+      },
+      "小米科技|M100 8+128": {
+        "price": 1444,
+        "retail": 1699,
+        "conflict": false
+      },
+      "OPPO|A6144+ 4+128": {
+        "price": 999,
+        "retail": 1399,
+        "conflict": false
+      },
+      "vivo|X500 Pro 16+1024": {
+        "price": 7689,
+        "retail": 8499,
+        "conflict": false
+      },
+      "OPPO|Reno15c 12+256": {
+        "price": 2590,
+        "retail": 2999,
+        "conflict": false
+      },
+      "vivo|X500 Pro Max 16+512": {
+        "price": 7689,
+        "retail": 8499,
+        "conflict": false
+      },
+      "华为|Mate 90 12+256": {
+        "price": 5100,
+        "retail": 5999,
+        "conflict": false
+      },
+      "OPPO|A7 Pro 8+256": {
+        "price": 2149,
+        "retail": 2499,
+        "conflict": false
+      },
+      "华为|Mate 90 Pro 12+512": {
+        "price": 6880,
+        "retail": 7999,
+        "conflict": false
+      },
+      "华为|畅享 100 Pro 6+512": {
+        "price": 2290,
+        "retail": 2699,
+        "conflict": false
+      },
+      "OPPO|A7 Pro 6+256": {
+        "price": 1891,
+        "retail": 2199,
+        "conflict": false
+      },
+      "华为|Mate 90 12+512": {
+        "price": 6020,
+        "retail": 6999,
+        "conflict": false
+      },
+      "OPPO|Find X10 E 16+512": {
+        "price": 4839,
         "retail": 5499,
         "conflict": false
       },
@@ -3201,183 +3309,18 @@
         "retail": 7499,
         "conflict": false
       },
-      "OPPO|Find X10 E 12+256": {
-        "price": 4399,
-        "retail": 4999,
-        "conflict": false
-      },
-      "iQOO|Z11x 8+256": {
-        "price": 1909,
-        "retail": 2099,
-        "conflict": false
-      },
-      "华为|Mate 90 Pro 16+512": {
-        "price": 7395,
-        "retail": 8499,
-        "conflict": false
-      },
-      "OPPO|A6144 6+256": {
-        "price": 1547,
-        "retail": 1799,
-        "conflict": false
-      },
-      "华为|nova 16 Pro 12+512": {
-        "price": 3855,
-        "retail": 4799,
-        "conflict": false
-      },
-      "OPPO|Reno15c 12+256": {
-        "price": 2590,
-        "retail": 2999,
-        "conflict": false
-      },
-      "OPPO|Find X10 16+1024": {
-        "price": 6674,
-        "retail": 7499,
-        "conflict": false
-      },
-      "vivo|X500 12+256": {
-        "price": 4889,
-        "retail": 5499,
-        "conflict": false
-      },
-      "OPPO|Reno17 Pro 12+512": {
-        "price": 4349,
-        "retail": 4999,
-        "conflict": false
-      },
-      "荣耀|Magic9 16+512": {
-        "price": 5190,
-        "retail": 5999,
-        "conflict": false
-      },
-      "华为|Pura 90 Pro 16+512": {
-        "price": 5590,
-        "retail": 6499,
-        "conflict": false
-      },
-      "华为|畅享 100 Pro 6+512": {
-        "price": 2290,
+      "OPPO|A7 Pro Max 12+256": {
+        "price": 2321,
         "retail": 2699,
         "conflict": false
       },
-      "华为|Pura 90 Pro 12+512": {
-        "price": 5100,
-        "retail": 5999,
-        "conflict": false
-      },
-      "OPPO|A6k 6+256": {
-        "price": 1719,
-        "retail": 1999,
-        "conflict": false
-      },
-      "vivo|X500 Pro 12+512": {
-        "price": 6329,
-        "retail": 6999,
-        "conflict": false
-      },
-      "vivo|X500 12+1024": {
-        "price": 6229,
-        "retail": 6999,
-        "conflict": false
-      },
-      "荣耀|Power2 12+256": {
-        "price": 2758,
-        "retail": 3199,
-        "conflict": false
-      },
-      "OPPO|Reno17 12+1024": {
-        "price": 4238,
-        "retail": 4899,
-        "conflict": false
-      },
-      "荣耀|700S 12+256": {
-        "price": 3113,
-        "retail": 3899,
-        "conflict": false
-      },
-      "OPPO|Find X10 Pro Max 12+512": {
-        "price": 6749,
-        "retail": 7499,
-        "conflict": false
-      },
-      "荣耀|Magic9 12+512": {
-        "price": 4760,
-        "retail": 5499,
-        "conflict": false
-      },
-      "荣耀|Magic9 Pro Max 16+512": {
-        "price": 6555,
-        "retail": 7499,
-        "conflict": false
-      },
-      "OPPO|Find X10 12+512": {
-        "price": 5339,
-        "retail": 5999,
-        "conflict": false
-      },
-      "vivo|S70 旗舰版 12+256": {
-        "price": 3479,
-        "retail": 3999,
-        "conflict": false
-      },
-      "iQOO|Z11s 8+256": {
-        "price": 2089,
-        "retail": 2299,
-        "conflict": false
-      },
-      "华为|nova 16 SE 8+256": {
-        "price": 2346,
-        "retail": 2899,
-        "conflict": false
-      },
-      "iQOO|Neo12 12+512": {
-        "price": 4689,
-        "retail": 5099,
-        "conflict": false
-      },
-      "小米科技|K100PMax16+512": {
-        "price": 5169,
-        "retail": 5499,
-        "conflict": false
-      },
-      "荣耀|V6 PNM AN10 16+512": {
-        "price": 9900,
-        "retail": 10999,
-        "conflict": false
-      },
-      "vivo|X500 Pro Max 16+512": {
-        "price": 7689,
-        "retail": 8499,
-        "conflict": false
-      },
-      "OPPO|Reno17 12+512": {
-        "price": 3459,
-        "retail": 3999,
-        "conflict": false
-      },
-      "vivo|S70 12+512": {
-        "price": 3439,
-        "retail": 3999,
+      "vivo|X300 E 12+512": {
+        "price": 4669,
+        "retail": 5299,
         "conflict": false
       },
       "OPPO|Find X10 Pro Max 16+512": {
         "price": 7199,
-        "retail": 7999,
-        "conflict": false
-      },
-      "vivo|S70 旗舰版 12+512": {
-        "price": 3909,
-        "retail": 4499,
-        "conflict": false
-      },
-      "vivo|S60 元气版 8+256": {
-        "price": 2519,
-        "retail": 2899,
-        "conflict": false
-      },
-      "华为|Mate 90 Pro 12+512": {
-        "price": 6880,
         "retail": 7999,
         "conflict": false
       },
@@ -3386,24 +3329,64 @@
         "retail": 1899,
         "conflict": false
       },
-      "vivo|X Fold6 12+512": {
+      "OPPO|Find X10 Pro Max 16+1024": {
         "price": 8099,
         "retail": 8999,
         "conflict": false
       },
-      "vivo|X Fold6 16+512": {
-        "price": 8999,
-        "retail": 9999,
+      "vivo|Y600i 6+256": {
+        "price": 1549,
+        "retail": 1799,
         "conflict": false
       },
-      "vivo|Y600s Pro 8+256": {
-        "price": 2319,
-        "retail": 2699,
+      "荣耀|Magic8 Pro BKQ AN10 16+512": {
+        "price": 5332,
+        "retail": 6199,
         "conflict": false
       },
-      "OPPO|A7 Pro 8+256": {
-        "price": 2149,
-        "retail": 2499,
+      "小米科技|R80 6+256": {
+        "price": 1799,
+        "retail": 2399,
+        "conflict": false
+      },
+      "vivo|S70 12+256": {
+        "price": 3099,
+        "retail": 3599,
+        "conflict": false
+      },
+      "vivo|X500 12+1024": {
+        "price": 6229,
+        "retail": 6999,
+        "conflict": false
+      },
+      "vivo|S60 12+512": {
+        "price": 3439,
+        "retail": 3999,
+        "conflict": false
+      },
+      "vivo|X500 Pro 12+512": {
+        "price": 6329,
+        "retail": 6999,
+        "conflict": false
+      },
+      "OPPO|Reno17 Pro 12+512": {
+        "price": 4349,
+        "retail": 4999,
+        "conflict": false
+      },
+      "荣耀|Power2 12+256": {
+        "price": 2758,
+        "retail": 3199,
+        "conflict": false
+      },
+      "vivo|Y600i 6+128": {
+        "price": 1379,
+        "retail": 1599,
+        "conflict": false
+      },
+      "荣耀|Magic9 AI版 12+512": {
+        "price": 4730,
+        "retail": 5499,
         "conflict": false
       },
       "vivo|Y600 8+256": {
@@ -3411,14 +3394,39 @@
         "retail": 2499,
         "conflict": false
       },
-      "小米科技|R80 6+128": {
-        "price": 1499,
-        "retail": 1999,
+      "OPPO|Reno17 12+1024": {
+        "price": 4238,
+        "retail": 4899,
         "conflict": false
       },
-      "OPPO|Find X10 16+512": {
-        "price": 5784,
-        "retail": 6499,
+      "荣耀|Magic9 Pro Max 12+512": {
+        "price": 6120,
+        "retail": 6999,
+        "conflict": false
+      },
+      "vivo|X500 Pro Max 卫星通信版 16+1024": {
+        "price": 8599,
+        "retail": 9499,
+        "conflict": false
+      },
+      "华为|nova 16 SE 8+256": {
+        "price": 2346,
+        "retail": 2899,
+        "conflict": false
+      },
+      "OPPO|Find X10 16+1024": {
+        "price": 6674,
+        "retail": 7499,
+        "conflict": false
+      },
+      "荣耀|Magic9 16+1024": {
+        "price": 6050,
+        "retail": 6999,
+        "conflict": false
+      },
+      "华为|Mate 90 Pro 12+256": {
+        "price": 6020,
+        "retail": 6999,
         "conflict": false
       }
     }
